@@ -1,0 +1,8 @@
+dividend_models:
+  outputs:
+    dev:
+      type: duckdb
+      # This points dbt directly to the file your dlt script generates
+      path: ../dividend_pipeline.duckdb
+      schema: main
+  target: dev

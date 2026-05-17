@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_companies
+    description: "Cleaned dimension table containing high-level dividend company data."
+    columns:
+      - name: ticker
+        description: "The unique stock market ticker symbol."
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_dividends
+    description: "Cleaned time-series historical dividend payment log."
+    columns:
+      - name: dividend_id
+        description: "Primary key hash of ticker and payment date."
+        tests:
+          - unique
+          - not_null
+      - name: ticker
+        tests:
+          - not_null

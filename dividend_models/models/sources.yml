@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_source
+    # This matches the schema name dlt created inside your DuckDB file
+    schema: raw_finance
+    tables:
+      - name: stg_raw_companies
+      - name: stg_raw_dividends

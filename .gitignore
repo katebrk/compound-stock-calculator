@@ -1,0 +1,18 @@
+# Ignore the Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Ignore the DuckDB database files and logs
+*.duckdb
+*.duckdb.wal
+*.log
+
+# Ignore local dbt runtime files
+dividend_models/dbt_packages/
+dividend_models/logs/
+dividend_models/target/
+
+# Ignore PyCharm IDE configuration files
+.idea/
